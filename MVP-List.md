@@ -5,20 +5,28 @@ Product Fish, a Product Hunt clone, is a curation of the best new fishes (produc
 
 ## 1. Hosting on Heroku (0.5 days)
 ## 2. Splash/User Authentication (2 days)
-- Users can sign up, sign in, log out
+- Users can sign up, sign in, and log out
 - Users can use a demo login to try the site
-- Users can't use certain features without logging in (creating chirps & likes)
-3. Chirps (04/06/2018, 2 days)
-Logged in users can create chirps
-Users can view a list chirps
-Logged in users can edit existing chirps
-4. Likes (04/10/2018, 2 days)
-Logged in users can 'like' chirps
-The like count is displayed for each chirp
-5. Dashboard and Profile (04/11/2018, 1 day)
-Users have a private dashboard of other user's chirps
-Users have a public profile of their own chirps
-6. Search Users (04/12/2018, 1 day)
-Users can search for other users through text to see that user's profile
-7. Production README (04/13/2018, 0.5 days)
+- Users cannot join the discussion or post a new product without logging in
+- Users can make searches without logging in
+- Users (logged in or not) can view all products
+- Logged in users can create products
+- Logged in users can edit/delete their own products
+## 3. User Profile Page (2 days)
+- Contains a username and a profile picture
+- Allows the user to edit username and profile picture
+- Includes a list of products the user has commented on
+## 4. Products (2-3 days)
+- Includes a product title and an image or video
+- Displays the product discussion
+- Product page is a modal
+## 5. Product Discussion (2 days)
+- All users can view the product discussion
+- Logged in users can comment on products
+- Logged in users can reply to comments
+## 6. Search Users/Products (2 days)
+- Users can search for other users and view another user's profile page
+- Users can search for products and view the product's page
+- Populates dropdown of matches while the user is searching
+## 7. Production README (0.5 days)
 
