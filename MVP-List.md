@@ -16,7 +16,7 @@ Product Fish, a Product Hunt clone, is a curation of the best new fishes (produc
 - Contains a username and a profile picture
 - Allows the user to edit username and profile picture
 - Includes a list of products the user has commented on
-## 4. Products (2-3 days)
+## 4. Products (CRUD) (2-3 days)
 - Includes a product title, description, and an image or video
 - Displays the product discussion
 - Product page is a modal
