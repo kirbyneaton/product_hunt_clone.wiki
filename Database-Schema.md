@@ -12,6 +12,11 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
+- index on `username, unique: true`
+- index on `session_token, unique: true`
+- `has_many products`
+- `has_many comments`
+
 ## `products`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
@@ -21,6 +26,10 @@
 | `user_id`       | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+
+- index on `user_id`
+- `has_many comments`
+- `belongs_to user`
 
 ## `comments`
 | **column name**     | **data type** | **details**                    |
@@ -32,3 +41,12 @@
 | `parent_comment_id` | integer       | not null, indexed, foreign key |
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
+
+- `parent_comment_id` references `comments`
+- index on `user_id`
+- index on `product_id`
+- index on `parent_comment_id`
+- `has_many comments`
+- `belongs_to user`
+- `belongs_to product`
+- `belongs_to comment`
