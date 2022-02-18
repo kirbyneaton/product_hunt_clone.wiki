@@ -1,7 +1,7 @@
-```
+```javascript
 {
   entities: {
-    chirps: {
+    products: {
       1: {
         id: 1,
         body: "bluebirds like blueberries",
@@ -39,11 +39,11 @@
   },
   ui: {
     loading: true/false,
-    modal: true/false
+    modalOpen: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    productForm: ["Product title cannot be blank"], ["Product description cannot be blank"]
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 1 }
 }
