@@ -29,7 +29,7 @@
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     },
-    likes: {
+    comments: {
         1: {
            id: 1, 
            userId: 2,
