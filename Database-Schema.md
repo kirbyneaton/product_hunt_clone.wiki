@@ -24,6 +24,7 @@
 | `title`         | string        | not null                       |
 | `description`   | string        | not null                       |
 | `user_id`       | integer       | not null, indexed, foreign key |
+| `comment_ids`   | array         | array of foreign keys          |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
@@ -37,14 +38,12 @@
 | `id`                | integer       | not null, primary key          |
 | `body`              | string        | not null                       |
 | `user_id`           | integer       | not null, indexed, foreign key |
-| `product_id`        | integer       | not null, indexed, foreign key |
 | `parent_comment_id` | integer       | not null, indexed, foreign key |
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
 
 - `parent_comment_id` references `comments`
 - index on `user_id`
-- index on `product_id`
 - index on `parent_comment_id`
 - `has_many comments`
 - `belongs_to user`
