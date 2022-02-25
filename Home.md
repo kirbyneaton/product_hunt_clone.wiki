@@ -1,4 +1,6 @@
-Welcome to the [product_hunt_clone] wiki!
+Welcome to the product_hunt_clone wiki!
+
+[Live link](home)
 
 # Product Hunt Clone Design Docs
 
