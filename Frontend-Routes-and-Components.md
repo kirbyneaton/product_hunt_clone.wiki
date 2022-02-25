@@ -18,7 +18,7 @@
         - `ProductIndexItem` (modal)
             - `Comments`
 - `/login`
-    - `LogInForm``
+    - `LogInForm`
 - `/signup`
     - `SignUpForm`
 
