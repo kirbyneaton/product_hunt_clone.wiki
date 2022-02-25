@@ -6,6 +6,7 @@
 ## API Endpoints
 ### `users`
 - `GET /api/users` - returns users for the user search feature
+- `GET /api/users/:id` - returns a user
 - `POST /api/users` - user sign up
 - `PATCH /api/user/:id` - user can edit username
 
