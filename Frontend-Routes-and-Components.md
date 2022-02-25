@@ -18,7 +18,8 @@
         - `ProductIndexItem` (modal)
             - `Comments`
 - `/login`
-    - `LogInForm`
+    - `LogInForm``
+- `/signup`
     - `SignUpForm`
 
 ## If logged in, also:
@@ -33,9 +34,6 @@
     - `ProductShow`
 - `products/:productId/edit`
     - `ProductForm`
-
-
-
 
 
 
