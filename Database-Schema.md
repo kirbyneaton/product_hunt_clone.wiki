@@ -4,8 +4,6 @@
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | integer       | not null, primary key     |
-| `name`            | string        |                           |
-| `email`           | string        |                           |
 | `username`        | string        | not null, indexed, unique |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |
@@ -22,7 +20,7 @@
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `title`         | string        | not null                       |
-| `description`   | string        | not null                       |
+| `description`   | text          | not null                       |
 | `user_id`       | integer       | not null, indexed, foreign key |
 | `comment_ids`   | array         | array of foreign keys          |
 | `created_at`    | datetime      | not null                       |
