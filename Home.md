@@ -1,6 +1,6 @@
 Welcome to the product_hunt_clone wiki!
 
-[Live link](home)
+[Live link](https://product-fish.herokuapp.com/#/)
 
 # Product Hunt Clone Design Docs
 
